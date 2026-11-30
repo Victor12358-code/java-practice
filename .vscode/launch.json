@@ -4,6 +4,20 @@
       "type": "java",
       "name": "Main",
       "request": "launch",
+      "mainClass": "Unit_02.Chapter_06.Q_02_06_02.Main",
+      "projectName": "java-practice_3a195432"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "Unit_02.Chapter_06.Q_02_06_01.Main",
+      "projectName": "java-practice_3a195432"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
       "mainClass": "Unit_02.Chapter_05.Q_02_05_01.Main",
       "projectName": "java-practice_3a195432"
     },
