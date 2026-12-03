@@ -4,8 +4,19 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
+        int L = length(scan);
+        int N = 1;
+        
+        while (L > 10){
+            N++;
+            L = length(scan);
+        }
+        System.out.printf("Darts thrown: %s\nBullseye distance: %s", N, L);
+        scan.close();
+    }
 
-        String a = scan.nextLine();
+    public static int length (Scanner scanner) {
+        String a = scanner.nextLine();
         int i = 0;
         String x = "";
         while (!(a.charAt(i) == ' ')) {
@@ -14,22 +25,6 @@ public class Main {
         }
         int k = Math.abs(Integer.parseInt(x));
         int l = Math.abs(Integer.parseInt(a.substring(i + 1, a.length())));
-
-        int N = 1;
-        
-        while (k + l > 10){
-            N++;
-            a = scan.nextLine();
-            i = 0;
-            x = "";
-            while (!(a.charAt(i) == ' ')) {
-                x += a.charAt(i);
-                i++;
-            }
-            k = Math.abs(Integer.parseInt(x));
-            l = Math.abs(Integer.parseInt(a.substring(i + 1, a.length())));
-        }
-        System.out.printf("Darts thrown: %s\nBullseye distance: %s", N, k + l);
-        scan.close();
+        return k+l;
     }
 }
