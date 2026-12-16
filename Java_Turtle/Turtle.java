@@ -236,6 +236,7 @@ public class Turtle implements Runnable, ActionListener, MouseListener, MouseMot
     private static void initColors()
     {
         colors = new HashMap<String, Color>();
+        colors.put("transparent", new Color(0x00000000, true)); // transparent
         colors.put("aliceblue", new Color(0xf0f8ff));
         colors.put("antiquewhite", new Color(0xfaebd7));
         colors.put("aqua", new Color(0x00ffff));

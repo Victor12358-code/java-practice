@@ -2,6 +2,13 @@
   "configurations": [
     {
       "type": "java",
+      "name": "TurtleFollowAlong",
+      "request": "launch",
+      "mainClass": "TurtleFollowAlong",
+      "projectName": "java-practice_3a195432"
+    },
+    {
+      "type": "java",
       "name": "Main1",
       "request": "launch",
       "mainClass": "Unit_02.Chapter_06.Q_02_06_02.Main1",
