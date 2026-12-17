@@ -3,12 +3,16 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        // implement
-
+        Scanner scan = new Scanner(System.in);
+        int x = Integer.parseInt(scan.nextLine());
+        System.out.println(diff21(x));
     }
 
     public static int diff21(int n) {
-        // copy your solution from CodingBat
-
+    if (n <= 21) {
+        return 21 - n;
+    } else {
+        return 2 * (n - 21);
+    }
     }
 }

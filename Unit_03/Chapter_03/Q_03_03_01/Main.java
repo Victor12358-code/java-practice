@@ -3,10 +3,17 @@ import java.util.Scanner;
 
 public class Main {
     public static void main(String[] args) {
-        // implement
+        Scanner scan = new Scanner(System.in);
+        boolean weekday = scan.nextBoolean();
+        boolean vacation = scan.nextBoolean();
+        System.out.println(sleepIn(weekday, vacation));
     }
 
     public static boolean sleepIn(boolean weekday, boolean vacation) {
-        // copy your solution from CodingBat
+    if (weekday == true && vacation == false) {
+       return false;
+    } else {
+        return true;
+    }
     }
 }
